@@ -1,4 +1,4 @@
-#**Pricing & Discount Impact Analysis Dashboard**
+# **Pricing & Discount Impact Analysis Dashboard**
 
 **Tech Stack:** Python | Power BI | Power Query
 
